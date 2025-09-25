@@ -1,0 +1,19 @@
+
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background:#f4f7fb; color:#222; }
+.app { max-width:1000px; margin:30px auto; padding:20px; background:white; border-radius:10px; box-shadow:0 4px 16px rgba(0,0,0,0.08); }
+header{display:flex;justify-content:space-between;align-items:center}
+.searchbar{display:flex;gap:8px;margin:16px 0}
+.searchbar input{flex:1;padding:8px;border-radius:6px;border:1px solid #ddd}
+button{cursor:pointer;padding:8px 10px;border-radius:6px;border:none;background:#1976d2;color:white}
+button.link{background:none;color:#1976d2;border:none;padding:0}
+main{display:flex;gap:20px}
+.left{width:220px}
+.center{flex:1}
+.weather-card{padding:16px;border-radius:8px;border:1px solid #e6eefb;background:#f9fdff}
+.weather-card .big{font-size:48px;margin:8px 0}
+.forecast-grid{display:flex;gap:10px;flex-wrap:wrap}
+.forecast-item{padding:8px;border-radius:6px;border:1px solid #eee;background:#fff;min-width:140px}
+.favorites ul{list-style:none;padding:0}
+.favorites li{display:flex;justify-content:space-between;align-items:center;padding:6px 0}
+.error{color:crimson}
+footer{margin-top:20px;text-align:center;color:#666}
